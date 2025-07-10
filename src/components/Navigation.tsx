@@ -14,10 +14,9 @@ const Navigation = () => {
   ];
 
   const socialLinks = [
-    { href: 'https://github.com', icon: Github, label: 'GitHub' },
-    { href: 'https://linkedin.com', icon: Linkedin, label: 'LinkedIn' },
-    { href: 'https://twitter.com', icon: Twitter, label: 'Twitter' },
-    { href: 'mailto:contact@yourname.com', icon: Mail, label: 'Email' },
+    { href: 'https://github.com/Arsalan-ca', icon: Github, label: 'GitHub' },
+    { href: 'https://www.linkedin.com/in/arsalan-moaddeli/', icon: Linkedin, label: 'LinkedIn' },
+    { href: 'mailto:arsalanmod2003@gmail.com', icon: Mail, label: 'Email' },
   ];
 
   return (
@@ -27,7 +26,7 @@ const Navigation = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
             <div className="text-xl font-bold text-gradient">
-              YourName.dev
+              Arsalan Moaddeli
             </div>
             
             {/* Desktop Navigation */}

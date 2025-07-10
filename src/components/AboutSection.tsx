@@ -14,7 +14,7 @@ const AboutSection = () => {
           <div className="relative">
             <div className="relative z-10 bg-gradient-primary p-1 rounded-2xl">
               <img
-                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=500&h=600&fit=crop&crop=face"
+                src={'/assets/photo.jpg'}
                 alt="Profile"
                 className="w-full h-auto rounded-2xl"
               />
@@ -27,25 +27,26 @@ const AboutSection = () => {
             <div className="bg-gray-800/50 backdrop-blur-sm rounded-2xl p-8 border border-gray-700">
               <h3 className="text-2xl font-bold mb-4 text-gradient">The Journey</h3>
               <p className="text-gray-300 leading-relaxed mb-4">
-                I'm a passionate full-stack developer with over 5 years of experience crafting 
-                digital solutions that make a difference. My journey began with curiosity about 
-                how websites work, and it evolved into a deep love for creating scalable, 
-                user-centered applications.
-              </p>
-              <p className="text-gray-300 leading-relaxed">
-                I specialize in modern JavaScript ecosystems, with expertise in React, Node.js, 
-                and cloud technologies. I believe in writing clean, maintainable code and 
-                staying up-to-date with the latest industry trends and best practices.
+                My journey into tech began with a curiosity for how things work and a desire to design and develop 
+                websites for clients as a freelancer, which gave me a strong foundation in front-end design and user experience. 
+                That creative beginning soon evolved into a deeper technical passion, leading me to explore full-stack development, 
+                machine learning, and AI integration. From transforming paper-heavy processes into smart digital workflows at Procor 
+                to building AI-led interview platforms at Brave Career, each step has taught me how to blend functionality with innovation. 
+                I've always been drawn to work that challenges me and makes a real-world impact.
               </p>
             </div>
 
             <div className="bg-gray-800/50 backdrop-blur-sm rounded-2xl p-8 border border-gray-700">
               <h3 className="text-2xl font-bold mb-4 text-gradient">What Drives Me</h3>
               <p className="text-gray-300 leading-relaxed">
-                I'm driven by the challenge of solving complex problems and the satisfaction 
-                of seeing ideas come to life through code. Whether it's optimizing performance, 
-                improving user experience, or building scalable architectures, I approach each 
-                project with enthusiasm and attention to detail.
+                What drives me is the thrill of solving meaningful problems through code and continuously
+                pushing the boundaries of what’s possible. I’m passionate about turning complex challenges
+                into elegant solutions — whether it’s automating workflows, enhancing user interfaces,
+                or applying AI to improve everyday tools. I thrive in fast-paced, collaborative environments
+                where I can learn from others, contribute original ideas, and iterate quickly.
+                I'm particularly inspired by the intersection of human-centered design and emerging
+                technologies, and I love working on projects that combine technical depth with user value.
+                For me, it's not just about writing code — it's about building things that matter.
               </p>
             </div>
 

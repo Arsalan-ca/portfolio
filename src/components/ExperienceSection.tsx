@@ -4,36 +4,33 @@ import { Briefcase, Calendar } from 'lucide-react';
 const ExperienceSection = () => {
   const experiences = [
     {
-      position: "Senior Full-Stack Developer",
-      company: "TechCorp Solutions",
-      period: "2022 - Present",
+      position: "Full-stack AI Engineer (Intern)",
+      company: "Brave Career",
+      period: "01/2025 - 04/2025",
       responsibilities: [
-        "Led development of a microservices architecture serving 100K+ daily active users",
-        "Mentored junior developers and established coding standards for the team",
-        "Implemented CI/CD pipelines reducing deployment time by 70%",
-        "Architected and built real-time features using WebSocket technology"
+        "Enhanced the user experience by redesigning UI components and improving the interface for better usability, which led to a 7% increase in sign-ups and optimizing existing functionality using TypeScript, Next.js, and Supabase. ",
+        "Developed AI-driven mock interview modules, collaborated with product managers and data scientists, built the features end-to-end, ensuring real-time updates and efficient data handling.",
+        "Automated data processing by developing a Python (Pandas) script to build an ETL pipeline that efficiently ingests data from Notion to Supabase. ",
       ]
     },
     {
-      position: "Full-Stack Developer",
-      company: "Innovation Labs",
-      period: "2020 - 2022",
+      position: "Data Analyst (co-op)",
+      company: "Procor Limited",
+      period: "02/2024 – 05/2024",
       responsibilities: [
-        "Developed and maintained 5+ client-facing web applications",
-        "Collaborated with design team to implement pixel-perfect UI components",
-        "Optimized database queries improving application performance by 40%",
-        "Integrated third-party APIs including payment processors and analytics tools"
+        "Transformed over 100 manual PDF forms into interactive digital forms using Adobe Acrobat tools and JS Editor, enabling seamless data entry on iPads, reducing paper usage by 90%, and utilizing OOP and JavaScript.",
+        "Collaborated with a team to implement dynamic, dependency-driven form fields using Adobe Acrobat and JavaScript, enhancing user experience and ensuring accurate data mapping across workflows.",
+        "Analyzed, troubleshooted, tested, and automated electronic documents to store only essential data fields from submitted forms, significantly reducing storage requirements and improving data retrieval accuracy.",
       ]
     },
     {
-      position: "Frontend Developer",
-      company: "StartupXYZ",
-      period: "2019 - 2020",
+      position: "ML Research Assistant (Intern)",
+      company: "McMaster Automotive Resource Centre",
+      period: "05/2023 – 12/2023",
       responsibilities: [
-        "Built responsive web applications using React and modern CSS",
-        "Worked directly with stakeholders to gather requirements and deliver solutions",
-        "Implemented automated testing reducing bug reports by 60%",
-        "Participated in agile development process and daily standups"
+        "Preprocessed and annotated large datasets, including fisheye camera frames and GPS data, for use in LSTM and RNN models to enhance pedestrian safety at intersections.",
+        "Brainstormed and deployed mathematical formulas to identify and track surrounding vehicles in a driver's field of view, creating a dataset for autonomous driving systems to improve situational awareness.",
+        "Trained deep learning models for speed and trajectory prediction, leveraging Python, MongoDB, and Google My Maps, while self-learning advanced ML techniques to optimize model performance.",
       ]
     }
   ];

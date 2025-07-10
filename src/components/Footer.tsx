@@ -12,15 +12,8 @@ const Footer = () => {
             Feel free to reach out if you'd like to collaborate!
           </p>
         </div>
-
-        <div className="flex justify-center items-center gap-2 text-gray-500">
-          <span>Built with</span>
-          <Heart size={16} className="text-red-500" />
-          <span>using React & Tailwind CSS</span>
-        </div>
-
         <div className="mt-4 text-gray-600 text-sm">
-          © 2024 Your Name. All rights reserved.
+          © 2025 Arsalan Moaddeli. All rights reserved.
         </div>
       </div>
     </footer>

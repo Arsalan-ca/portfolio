@@ -47,9 +47,7 @@ const ChatSection = () => {
     <section id="chat" className="min-h-screen flex items-center justify-center px-4 py-20">
       <div className="max-w-6xl mx-auto text-center">
         <h1 className="text-5xl md:text-7xl font-bold mb-6">
-          <span className="text-gradient">Full-Stack</span>
-          <br />
-          Developer
+          <span className="text-gradient">Full-Stack</span><span className='text-white ml-4'>Developer</span>
         </h1>
         <p className="text-xl text-gray-400 mb-12 max-w-2xl mx-auto">
           Building modern web applications with cutting-edge technologies.
@@ -58,13 +56,7 @@ const ChatSection = () => {
 
         {/* Computer Monitor */}
         <div className="relative max-w-4xl mx-auto">
-          {/* Monitor Stand */}
-          <div className="flex justify-center mb-4">
-            <div className="w-16 h-8 bg-gray-700 rounded-t-lg"></div>
-          </div>
-          <div className="flex justify-center mb-8">
-            <div className="w-32 h-4 bg-gray-600 rounded-full"></div>
-          </div>
+          
 
           {/* Monitor Screen */}
           <div className="monitor-bezel rounded-3xl p-6 mx-auto max-w-3xl">
@@ -106,7 +98,7 @@ const ChatSection = () => {
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   onKeyPress={(e) => e.key === 'Enter' && handleSend()}
-                  placeholder="Ask about my skills, experience, or projects..."
+                  placeholder="Enter only the keywords..."
                   className="flex-1 bg-gray-800 border border-gray-600 rounded px-3 py-2 text-white font-mono text-sm focus:outline-none focus:border-blue-500"
                 />
                 <button

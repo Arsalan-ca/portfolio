@@ -4,27 +4,26 @@ import { ExternalLink, Github } from 'lucide-react';
 const ProjectsSection = () => {
   const projects = [
     {
-      name: "E-Commerce Platform",
-      description: "A full-featured e-commerce solution with real-time inventory management and payment processing.",
-      technologies: ["React", "Node.js", "PostgreSQL", "Stripe"],
-      github: "https://github.com/yourusername/ecommerce-platform",
-      live: "https://ecommerce-demo.com",
-      testimonial: "This platform increased our sales by 150% and streamlined our entire business process."
+      name: "10X AI Engineer Hackathon 🚀",
+      description: "An AI-powered candidate search engine built to help hiring managers, employers, and startup founders discover top talent faster and smarter.",
+      technologies: ["React", "Next.js", "Supabase (PostgreSQL)", "Vercel"],
+      github: "https://github.com/Arsalan-ca/ai-engineer-hackathon",
+      live: "https://ai-engineer-hackathon.vercel.app/",
+      testimonial: "This platform increased our hiring by 15% and streamlined our entire business process."
     },
     {
-      name: "Task Management SaaS",
+      name: "ArtTherapy Assistant",
       description: "A collaborative project management tool with real-time updates and team collaboration features.",
       technologies: ["TypeScript", "React", "Express", "MongoDB"],
-      github: "https://github.com/yourusername/task-manager",
+      github: "https://github.com/Arsalan-ca/ArtTherapy-Assistant",
       live: "https://taskmanager-demo.com",
       testimonial: "The intuitive interface and powerful features made our team 40% more productive."
     },
     {
-      name: "Analytics Dashboard",
-      description: "A comprehensive analytics dashboard with interactive charts and real-time data visualization.",
-      technologies: ["Vue.js", "Python", "FastAPI", "Redis"],
-      github: "https://github.com/yourusername/analytics-dashboard",
-      live: "https://analytics-demo.com",
+      name: "Travel Wishlist App",
+      description: "The Travel Wishlist App is a full-stack application designed to help users manage and organize their travel destinations.",
+      technologies: ["React Native", "Express.js", "SQLite", "API: Axios"],
+      github: "https://github.com/Arsalan-ca/Travel-Wish-List",
       testimonial: "The insights provided by this dashboard helped us make data-driven decisions that saved our company $100K annually."
     }
   ];
@@ -87,15 +86,17 @@ const ProjectsSection = () => {
                   <Github size={16} />
                   <span className="text-sm">Code</span>
                 </a>
-                <a
-                  href={project.live}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-4 py-2 bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors flex-1 justify-center"
-                >
-                  <ExternalLink size={16} />
-                  <span className="text-sm">Live</span>
-                </a>
+                {project.live && (
+                  <a
+                    href={project.live}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 px-4 py-2 bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors flex-1 justify-center"
+                  >
+                    <ExternalLink size={16} />
+                    <span className="text-sm">Live</span>
+                  </a>
+                )}
               </div>
             </div>
           ))}
