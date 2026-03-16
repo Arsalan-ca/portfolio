@@ -29,7 +29,7 @@ const ResumeSection = () => {
             View Online
           </button> */}
            <a
-    href="/assets/M-Moaddeli-Resume.pdf"
+    href="/assets/AM-Resume.pdf"
     target="_blank"
     rel="noopener noreferrer"
     className="flex items-center gap-3 px-8 py-4 bg-gray-800 hover:bg-gray-700 border border-gray-600 rounded-lg transition-colors font-semibold"
