@@ -4,6 +4,22 @@ import { Briefcase, Calendar } from 'lucide-react';
 const ExperienceSection = () => {
   const experiences = [
     {
+      position: "Full-Stack Developer",
+      company: "Moldavite Business Booster",
+      period: "08/2025 - Present",
+      responsibilities: [
+        "Develop and maintain client websites and web applications using WordPress, Elementor, and modern JavaScript frameworks, managing repositories with GitHub and deploying applications on Vercel.",
+        "Work with Supabase and PostgreSQL databases, writing SQL queries and scripts to create, modify, and manage application data.",
+        "Generate monthly project and performance reports, documenting progress, analytics insights, and client deliverables.",
+        "Manage Google Ads and Facebook Ads campaigns, including audience targeting, keyword strategy, and monitoring engagement and conversion metrics.",
+        "Track marketing performance metrics such as traffic growth, engagement, and conversion rates, identifying trends and recommending improvements.",
+        "Support SEO optimization by analyzing website keywords, updating metadata, improving site structure, and publishing weekly blog posts to increase organic search visibility.",
+        "Provide technical support and customer service, troubleshooting issues and ensuring timely communication and resolution.",
+        "Maintain documentation for project updates, campaign performance, and development progress.",
+
+      ]
+    },
+    {
       position: "Full-stack AI Engineer (Intern)",
       company: "Brave Career",
       period: "01/2025 - 04/2025",
