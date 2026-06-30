@@ -1,60 +1,109 @@
 
+const skillCategories = [
+  {
+    label: 'AI & Development',
+    color: 'blue',
+    skills: ['LLM API (OpenAI)', 'Prompt Design', 'React', 'Next.js', 'TypeScript', 'Python', 'SQL'],
+  },
+  {
+    label: 'Databases & Cloud',
+    color: 'cyan',
+    skills: ['PostgreSQL', 'Supabase', 'Firebase', 'AWS', 'GCP', 'Azure', 'Vercel'],
+  },
+  {
+    label: 'Content & Comms',
+    color: 'purple',
+    skills: ['SEO Blog Writing', 'Client Documentation', 'Stakeholder Presentations', 'Canva', 'Photoshop', 'CapCut'],
+  },
+  {
+    label: 'Marketing & Tools',
+    color: 'green',
+    skills: ['Meta Ads', 'Google Ads', 'Git / GitHub', 'Cypress', 'Expo', 'VS Code'],
+  },
+];
+
+const colorMap: Record<string, string> = {
+  blue: 'bg-blue-600/20 text-blue-300 border-blue-500/30',
+  cyan: 'bg-cyan-600/20 text-cyan-300 border-cyan-500/30',
+  purple: 'bg-purple-600/20 text-purple-300 border-purple-500/30',
+  green: 'bg-green-600/20 text-green-300 border-green-500/30',
+};
+
+const labelColorMap: Record<string, string> = {
+  blue: 'text-blue-400',
+  cyan: 'text-cyan-400',
+  purple: 'text-purple-400',
+  green: 'text-green-400',
+};
+
 const AboutSection = () => {
   return (
     <section id="about" className="py-20 px-4">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4">
             About <span className="text-gradient">Me</span>
           </h2>
+          <p className="text-gray-400 max-w-xl mx-auto">
+            AI developer and technical communicator — bridging technical depth with clear storytelling.
+          </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="grid lg:grid-cols-2 gap-12 items-start">
           {/* Profile Image */}
           <div className="relative">
-            <div className="relative z-10 bg-gradient-primary p-1 rounded-2xl">
+            <div className="relative z-10 bg-gradient-primary p-0.5 rounded-2xl">
               <img
-                src={'/assets/photo.jpg'}
-                alt="Profile"
-                className="w-full h-auto rounded-2xl"
+                src="/assets/photo.jpg"
+                alt="Mohammad (Arsalan) Moaddeli"
+                className="w-full h-auto rounded-2xl object-cover"
               />
             </div>
-            <div className="absolute inset-0 bg-gradient-primary blur-xl opacity-30 rounded-2xl"></div>
+            <div className="absolute inset-0 bg-gradient-primary blur-2xl opacity-20 rounded-2xl -z-10" />
           </div>
 
-          {/* About Content */}
+          {/* Right Column */}
           <div className="space-y-6">
-            <div className="bg-gray-800/50 backdrop-blur-sm rounded-2xl p-8 border border-gray-700">
-              <h3 className="text-2xl font-bold mb-4 text-gradient">The Journey</h3>
-              <p className="text-gray-300 leading-relaxed mb-4">
-                My journey into tech began with a curiosity for how things work and a desire to design and develop 
-                websites for clients as a freelancer, which gave me a strong foundation in front-end design and user experience. 
-                That creative beginning soon evolved into a deeper technical passion, leading me to explore full-stack development, 
-                machine learning, and AI integration. From transforming paper-heavy processes into smart digital workflows at Procor 
-                to building AI-led interview platforms at Brave Career, each step has taught me how to blend functionality with innovation. 
-                I've always been drawn to work that challenges me and makes a real-world impact.
+            <div className="bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-700">
+              <h3 className="text-xl font-bold mb-3 text-gradient">The Journey</h3>
+              <p className="text-gray-300 text-sm leading-relaxed">
+                My journey began freelancing — designing and building websites for 40+ clients — which gave me a
+                strong foundation in front-end and UX. That evolved into full-stack development, machine
+                learning, and AI integration. From transforming paper-heavy workflows at Procor using Adobe APIs
+                to building AI-led interview platforms at Brave Career using OpenAI, each step has sharpened
+                my ability to blend functionality with innovation.
               </p>
             </div>
 
-            <div className="bg-gray-800/50 backdrop-blur-sm rounded-2xl p-8 border border-gray-700">
-              <h3 className="text-2xl font-bold mb-4 text-gradient">What Drives Me</h3>
-              <p className="text-gray-300 leading-relaxed">
-                What drives me is the thrill of solving meaningful problems through code and continuously
-                pushing the boundaries of what’s possible. I’m passionate about turning complex challenges
-                into elegant solutions — whether it’s automating workflows, enhancing user interfaces,
-                or applying AI to improve everyday tools. I thrive in fast-paced, collaborative environments
-                where I can learn from others, contribute original ideas, and iterate quickly.
-                I'm particularly inspired by the intersection of human-centered design and emerging
-                technologies, and I love working on projects that combine technical depth with user value.
-                For me, it's not just about writing code — it's about building things that matter.
+            <div className="bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-700">
+              <h3 className="text-xl font-bold mb-3 text-gradient">What Drives Me</h3>
+              <p className="text-gray-300 text-sm leading-relaxed">
+                The thrill of solving meaningful problems through code — and the equally important challenge of
+                communicating that work clearly. I bridge technical and business audiences in fast-moving
+                environments, turning complex AI/data work into decisions that create real-world impact.
               </p>
             </div>
 
-            {/* Skills Grid */}
-            <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-              {['JavaScript', 'TypeScript', 'React', 'Node.js', 'Python', 'PostgreSQL'].map((skill) => (
-                <div key={skill} className="bg-gray-800/30 rounded-lg p-3 text-center border border-gray-700 hover:border-blue-500 transition-colors">
-                  <span className="text-sm font-medium text-gray-300">{skill}</span>
+            {/* Skill categories */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {skillCategories.map((cat) => (
+                <div
+                  key={cat.label}
+                  className="bg-gray-800/40 rounded-xl p-4 border border-gray-700"
+                >
+                  <p className={`text-xs font-semibold uppercase tracking-widest mb-3 ${labelColorMap[cat.color]}`}>
+                    {cat.label}
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {cat.skills.map((skill) => (
+                      <span
+                        key={skill}
+                        className={`px-2.5 py-1 rounded-full text-xs font-medium border ${colorMap[cat.color]}`}
+                      >
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               ))}
             </div>

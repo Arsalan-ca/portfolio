@@ -5,6 +5,7 @@ import AboutSection from '../components/AboutSection';
 import ProjectsSection from '../components/ProjectsSection';
 import ResumeSection from '../components/ResumeSection';
 import ExperienceSection from '../components/ExperienceSection';
+import EducationSection from '../components/EducationSection';
 import Footer from '../components/Footer';
 
 const Index = () => {
@@ -14,8 +15,9 @@ const Index = () => {
       <ChatSection />
       <AboutSection />
       <ProjectsSection />
-      <ResumeSection />
       <ExperienceSection />
+      <EducationSection />
+      <ResumeSection />
       <Footer />
     </div>
   );

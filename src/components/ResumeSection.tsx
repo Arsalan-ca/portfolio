@@ -17,7 +17,7 @@ const ResumeSection = () => {
         {/* Resume Actions */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
           <a
-            href="/assets/M-Moaddeli-Resume.pdf"
+            href="/assets/Ai_developer.pdf"
             download
             className="flex items-center gap-3 px-8 py-4 bg-gradient-primary hover:opacity-90 rounded-lg transition-all duration-300 hover:scale-105 font-semibold"
           >
